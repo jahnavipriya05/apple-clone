@@ -1,0 +1,11 @@
+.box{
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+}
+.box1{
+    background-color: blue;
+}
+.box2{
+    background-color: brown;
+}
